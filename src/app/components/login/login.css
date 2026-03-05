@@ -1,0 +1,10 @@
+.login-container {
+  width: 350px;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  color: white;
+  text-align: center;
+  margin: 150px auto;
+}
