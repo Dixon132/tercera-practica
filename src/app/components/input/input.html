@@ -1,8 +1,17 @@
-<div class="input-group">
+<div 
+  class="input-wrapper"
+  (mousemove)="onMouseMove($event)"
+  (mouseleave)="onMouseLeave()"
+>
+
   <label>{{ label }}</label>
+
   <input
     [type]="type"
     [(ngModel)]="value"
     [placeholder]="placeholder"
+    (focus)="focused = true"
+    (blur)="focused = false"
   />
+
 </div>
